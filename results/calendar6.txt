@@ -1,0 +1,26 @@
+MASM 5.0 / DOSBox 0.74 verification
+Date: 2026-11-24
+
+Assembler summary:
+0 Warning Errors
+0 Severe Errors
+
+Input: 2026, 11
+2026 November
+Su  Mo  Tu  We  Th  Fr  Sa
+   1   2   3   4   5   6   7
+   8   9  10  11  12  13  14
+  15  16  17  18  19  20  21
+  22  23  24  25  26  27  28
+  29  30
+
+Boundary checks:
+- 2000-02: 29 days; passed.
+- 1900-02: 28 days; passed.
+- 2100-01: rejected as outside 1900..2099; passed.
+
+Machine-code checks:
+- Conditional short jump: 73 rel8
+- Near bridge jump: E9 rel16
+- Far call: 9A ptr16:16
+- Far return: CB

@@ -1,0 +1,25 @@
+MASM 5.0 / DOSBox 0.74 multi-module verification
+Date: 2026-11-24
+
+CALMAIN.ASM: 0 Warning Errors, 0 Severe Errors
+CALIO.ASM:   0 Warning Errors, 0 Severe Errors
+CALCORE.ASM: 0 Warning Errors, 0 Severe Errors
+LINK: successful
+
+Input: 2026, 11
+2026 November
+Su  Mo  Tu  We  Th  Fr  Sa
+   1   2   3   4   5   6   7
+   8   9  10  11  12  13  14
+  15  16  17  18  19  20  21
+  22  23  24  25  26  27  28
+  29  30
+
+Homework 6 and Homework 7 normalized outputs are identical.
+
+Observed machine code:
+- Cross-file same-segment near CALL read_inputs: E8 rel16
+- Cross-segment far CALL build_calendar: 9A ptr16:16
+- Near RET: C3
+- Far RET: CB
+- RET with one word argument cleanup: C2 0002

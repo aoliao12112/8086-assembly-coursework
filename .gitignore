@@ -13,6 +13,8 @@ Debug/
 Release/
 x64/
 build-c/
+/stdout.txt
+/stderr.txt
 *.user
 *.suo
 *.VC.db
