@@ -1,0 +1,18 @@
+MASM 5.0 / DOSBox 0.74 verification
+Date: 2026-12-04
+
+Assembler: 0 Warning Errors, 0 Severe Errors
+Link: successful
+BIOSKEY.LST contains no CD 21 machine code.
+
+Observed instructions:
+- INT 16H/AH=02H: read shift flags
+- INT 16H/AH=01H: check keyboard buffer
+- INT 16H/AH=00H: read keystroke
+- INT 10H/AH=0EH: teletype character output
+- RETF to PSP:0000: terminate without INT 21H
+
+Automated Shift-path test:
+A temporary untracked helper set bits 0 and 1 at BIOS data address
+0040:0017. BIOSKEY detected the flags, followed its termination path,
+and DOSBox exited normally with code 0.

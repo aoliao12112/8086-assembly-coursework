@@ -1,0 +1,25 @@
+MASM 5.0 / DOSBox 0.74 verification
+Date: 2026-12-04
+
+Assembler: 0 Warning Errors, 0 Severe Errors
+Link: successful
+
+Trigger:
+MOV AL,7FH
+ADD AL,1
+INTO
+
+Observed machine code:
+- INTO: CE
+- IRET: CF
+- INT 21H get vector 4: AX=3504H
+- INT 21H set vector 4: AX=2504H
+
+Runtime verification:
+- Custom INT 4 handler invocation count: 1
+- Original INT 4 vector restored before exit: yes
+- Captured result: Handler invoked and old INT 4 vector restored.
+
+Debugging correction:
+The first version passed data-segment DS with the ISR offset to AH=25H.
+The corrected version temporarily sets DS=CS before installing DS:DX.

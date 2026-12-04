@@ -15,6 +15,8 @@
 | 作业题目 6 | 输入年月并输出日历、两代码段、三种传参方式 | `WORK/CALEND6.ASM`、`WORK/CalendarC/calendar.c` | [查看说明](assignments/06-calendar/README.md) |
 | 作业题目 7 | 多模块日历、跨文件调用、宏机制 | `WORK/CAL7/` | [查看说明](assignments/07-multimodule-calendar/README.md) |
 | 作业题目 8 | 工资计算、结构化表、DWORD 除法、多模块 | `WORK/SAL8/`、`WORK/SalaryC/salary.c` | [查看说明](assignments/08-salary-calculation/README.md) |
+| 课堂作业 | BIOS 键盘与显示中断，不使用 `INT 21H` | `WORK/BIOSKEY.ASM` | [查看说明](assignments/class-bios-interrupt/README.md) |
+| 作业题目 9 | 重写 INT 4 溢出中断服务程序、`INTO/IRET` | `WORK/OVF9/` | [查看说明](assignments/09-overflow-interrupt/README.md) |
 
 实际运行记录保存在 [`results`](results/)；所有汇编源程序均已重新汇编、链接并运行验证。
 
@@ -59,6 +61,8 @@ q                 ; 退出 DEBUG
 - `CALEND6.ASM`：正确输出 1900～2099 年任意月份，并演示近调用、远调用与三种传参方式
 - `CAL7/`：将日历拆成 3 个汇编模块和 1 个宏文件，比较跨文件同段调用与跨段调用
 - `SAL8/`：将 21 年公司数据写入 16 字节记录，计算并输出人均收入
+- `BIOSKEY.ASM`：使用 BIOS `INT 16H/INT 10H` 回显按键，检测左右 Shift 后退出
+- `OVF9/`：保存、替换并恢复 INT 4 向量，通过 `INTO` 触发自定义溢出 ISR
 - C 程序均以 Win32/x86 方式生成并运行，反汇编摘录见对应作业说明
 
 > 注意：Visual Studio 生成的是现代 **32 位 x86** 汇编，不是 8086 指令；它适合观察 C 的循环、比较、跳转和函数调用如何被翻译。
