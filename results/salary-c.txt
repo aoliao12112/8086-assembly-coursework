@@ -1,0 +1,15 @@
+Visual Studio Win32/x86 Debug verification
+Date: 2026-12-04
+
+All 21 rows match the MASM/DOSBox program.
+
+First row: 1975, 16, 3, 5
+1992 row: 1992, 2759000, 11542, 239
+Last row: 1995, 5937000, 17800, 333
+
+Generated x86 division sequence:
+MOVZX employee WORD -> ECX
+MOV income DWORD -> EAX
+XOR EDX, EDX
+DIV ECX
+MOV AX -> average WORD

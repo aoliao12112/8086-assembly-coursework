@@ -14,6 +14,7 @@
 | 作业题目 5 | 递归输出斐波那契数列、大整数、栈空间分析 | `WORK/FIBREC.ASM`、`WORK/FibonacciC/fibonacci.c` | [查看说明](assignments/05-recursive-fibonacci/README.md) |
 | 作业题目 6 | 输入年月并输出日历、两代码段、三种传参方式 | `WORK/CALEND6.ASM`、`WORK/CalendarC/calendar.c` | [查看说明](assignments/06-calendar/README.md) |
 | 作业题目 7 | 多模块日历、跨文件调用、宏机制 | `WORK/CAL7/` | [查看说明](assignments/07-multimodule-calendar/README.md) |
+| 作业题目 8 | 工资计算、结构化表、DWORD 除法、多模块 | `WORK/SAL8/`、`WORK/SalaryC/salary.c` | [查看说明](assignments/08-salary-calculation/README.md) |
 
 实际运行记录保存在 [`results`](results/)；所有汇编源程序均已重新汇编、链接并运行验证。
 
@@ -57,6 +58,7 @@ q                 ; 退出 DEBUG
 - `FIBREC.ASM`：递归输出前 100 个斐波那契数，使用 6 个基数为 10000 的字单元避免溢出
 - `CALEND6.ASM`：正确输出 1900～2099 年任意月份，并演示近调用、远调用与三种传参方式
 - `CAL7/`：将日历拆成 3 个汇编模块和 1 个宏文件，比较跨文件同段调用与跨段调用
+- `SAL8/`：将 21 年公司数据写入 16 字节记录，计算并输出人均收入
 - C 程序均以 Win32/x86 方式生成并运行，反汇编摘录见对应作业说明
 
 > 注意：Visual Studio 生成的是现代 **32 位 x86** 汇编，不是 8086 指令；它适合观察 C 的循环、比较、跳转和函数调用如何被翻译。
