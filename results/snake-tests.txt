@@ -1,0 +1,25 @@
+8086 Text-Mode Snake verification
+=================================
+
+Toolchain: MASM 5.0 + Microsoft Overlay Linker 3.60 + DOSBox 0.74
+
+Build verification:
+- SNAKE.ASM: 0 warning errors, 0 severe errors
+- GAME.ASM: 0 warning errors, 0 severe errors
+- INPUT.ASM: 0 warning errors, 0 severe errors
+- TIMER.ASM: 0 warning errors, 0 severe errors
+- DRAW.ASM: 0 warning errors, 0 severe errors
+- Link: successful, SNAKE.EXE generated
+
+Automated game-logic verification:
+- Initial length and head position: passed
+- Normal movement: passed
+- Food, growth and score update: passed
+- Wall collision: passed
+- Self collision: passed
+
+DOSBox smoke verification:
+- Program startup: passed
+- Q key handling and normal exit: passed
+
+Result: all selected checks passed.

@@ -17,6 +17,7 @@
 | 作业题目 8 | 工资计算、结构化表、DWORD 除法、多模块 | `WORK/SAL8/`、`WORK/SalaryC/salary.c` | [查看说明](assignments/08-salary-calculation/README.md) |
 | 课堂作业 | BIOS 键盘与显示中断，不使用 `INT 21H` | `WORK/BIOSKEY.ASM` | [查看说明](assignments/class-bios-interrupt/README.md) |
 | 作业题目 9 | 重写 INT 4 溢出中断服务程序、`INTO/IRET` | `WORK/OVF9/` | [查看说明](assignments/09-overflow-interrupt/README.md) |
+| 课程项目 | 8086 文本模式贪吃蛇，多模块、BIOS 键盘与计时、显存绘制 | `WORK/SNAKE/` | [查看说明](WORK/SNAKE/README.md) |
 
 实际运行记录保存在 [`results`](results/)；所有汇编源程序均已重新汇编、链接并运行验证。
 
@@ -63,6 +64,7 @@ q                 ; 退出 DEBUG
 - `SAL8/`：将 21 年公司数据写入 16 字节记录，计算并输出人均收入
 - `BIOSKEY.ASM`：使用 BIOS `INT 16H/INT 10H` 回显按键，检测左右 Shift 后退出
 - `OVF9/`：保存、替换并恢复 INT 4 向量，通过 `INTO` 触发自定义溢出 ISR
+- `SNAKE/`：方向键控制贪吃蛇，支持食物、增长、计分、加速、暂停、重开、墙体与自身碰撞
 - C 程序均以 Win32/x86 方式生成并运行，反汇编摘录见对应作业说明
 
 > 注意：Visual Studio 生成的是现代 **32 位 x86** 汇编，不是 8086 指令；它适合观察 C 的循环、比较、跳转和函数调用如何被翻译。

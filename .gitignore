@@ -4,6 +4,7 @@ MASM/
 # MASM build products
 *.OBJ
 *.EXE
+!WORK/SNAKE/SNAKE.EXE
 *.LST
 *.MAP
 

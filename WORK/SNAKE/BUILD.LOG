@@ -1,0 +1,52 @@
+Snake build log
+[1/6] Assemble main module...
+Microsoft (R) Macro Assembler Version 5.00
+Copyright (C) Microsoft Corp 1981-1985, 1987.  All rights reserved.
+
+
+  51704 + 448440 Bytes symbol space free
+
+      0 Warning Errors
+      0 Severe  Errors
+[2/6] Assemble game module...
+Microsoft (R) Macro Assembler Version 5.00
+Copyright (C) Microsoft Corp 1981-1985, 1987.  All rights reserved.
+
+
+  51592 + 448552 Bytes symbol space free
+
+      0 Warning Errors
+      0 Severe  Errors
+[3/6] Assemble input module...
+Microsoft (R) Macro Assembler Version 5.00
+Copyright (C) Microsoft Corp 1981-1985, 1987.  All rights reserved.
+
+
+  51744 + 448400 Bytes symbol space free
+
+      0 Warning Errors
+      0 Severe  Errors
+[4/6] Assemble timer module...
+Microsoft (R) Macro Assembler Version 5.00
+Copyright (C) Microsoft Corp 1981-1985, 1987.  All rights reserved.
+
+
+  51746 + 464782 Bytes symbol space free
+
+      0 Warning Errors
+      0 Severe  Errors
+[5/6] Assemble drawing module...
+Microsoft (R) Macro Assembler Version 5.00
+Copyright (C) Microsoft Corp 1981-1985, 1987.  All rights reserved.
+
+
+  51554 + 448590 Bytes symbol space free
+
+      0 Warning Errors
+      0 Severe  Errors
+[6/6] Link executable...
+
+Microsoft (R) Overlay Linker  Version 3.60
+Copyright (C) Microsoft Corp 1983-1987.  All rights reserved.
+
+BUILD SUCCESSFUL

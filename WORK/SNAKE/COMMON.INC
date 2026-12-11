@@ -1,0 +1,28 @@
+SCREEN_COLS  equ 80
+SCREEN_ROWS  equ 25
+
+TOP_BORDER   equ 3
+BOTTOM_BORDER equ 24
+LEFT_BORDER  equ 0
+RIGHT_BORDER equ 79
+
+MIN_X equ 1
+MAX_X equ 78
+MIN_Y equ 4
+MAX_Y equ 23
+
+MAX_SNAKE equ 200
+
+DIR_UP    equ 0
+DIR_RIGHT equ 1
+DIR_DOWN  equ 2
+DIR_LEFT  equ 3
+
+ATTR_NORMAL equ 07h
+ATTR_BORDER equ 1bh
+ATTR_HEAD   equ 0ah
+ATTR_BODY   equ 02h
+ATTR_FOOD   equ 0ch
+ATTR_TITLE  equ 0eh
+ATTR_INFO   equ 0bh
+ATTR_ALERT  equ 4fh
